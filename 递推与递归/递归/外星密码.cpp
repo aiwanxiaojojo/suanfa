@@ -33,7 +33,7 @@ int main(){
     cin >> s;
     int pos = 0;
     cout << dfs(s,pos);
-
+    
 
     return 0;
 }

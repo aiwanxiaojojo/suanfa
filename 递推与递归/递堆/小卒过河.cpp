@@ -1,6 +1,6 @@
 #include<bits/stdc++.h>
 using namespace std;
-int main(){
+int main222(){
     int n,m,x,y;
     cin >> n >> m >> x >> y;
     long long a[n+1][m+1];

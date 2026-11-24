@@ -31,7 +31,7 @@ void printBig(const vector<int>&a){
     }
     cout << endl;
 }
-int main(){
+int main2(){
     ios::sync_with_stdio(false);
     cin.tie(0);
     cout.tie(0);
